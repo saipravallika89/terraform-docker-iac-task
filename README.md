@@ -70,6 +70,7 @@ Step 3: Initialize Terraform
 1.Executed:
 
 terraform init: This command downloaded the required Docker provider and initialized the Terraform working directory.
+
 ![Terraform Initialization](screenshots/01.terraform_init.png)
 
 Step 4: Generate Execution Plan
@@ -81,6 +82,7 @@ Terraform displayed the infrastructure changes before applying them.
 Expected result:
 
 Plan: 2 to add, 0 to change, 0 to destroy.
+
 ![Terraform plan](screenshots/02.terraform_apply.png)
 
 Step 5: Provision Infrastructure
@@ -139,7 +141,7 @@ Expected result:
 Destroy complete! Resources: 2 destroyed.
 
 
-![Terraform_destroy ](screenshots/07-terraform destroy.png)
+![Terraform_destroy](screenshots/07-terraform_destroy.png)
 
 Verified the remaining Docker containers using: docker ps -a
 
