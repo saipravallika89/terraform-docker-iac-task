@@ -92,12 +92,15 @@ terraform apply
 Confirmed the operation by entering yes.
 
 Terraform successfully created the Docker image and Nginx container.
-![Terraform Apply](screenshots/03-terraform_apply.png)
-![Docker_image](screenshots/04-docker-container.png)
+
+![Terraform Apply](screenshots/03-terraform-apply.png)
+
 
 Step 6: Verify Docker Container
 
 Executed: docker ps
+
+![Docker_image](screenshots/04-docker-container.png)
 
 Verified that the terraform-nginx container was running.
 
@@ -119,6 +122,7 @@ Also inspected the container using:
 terraform state show docker_container.nginx_container
 
 Terraform state was used to verify the resources managed by Terraform.
+
 ![Terraform_state_list ](screenshots/06-terraform-state.png)
 
 
@@ -133,7 +137,9 @@ Terraform successfully destroyed both managed resources.
 Expected result:
 
 Destroy complete! Resources: 2 destroyed.
-![Terraform_destroy ](screenshots/07-terraform-destroy.png)
+
+
+![Terraform_destroy ](screenshots/07-terraformdestroy.png)
 
 Verified the remaining Docker containers using: docker ps -a
 
