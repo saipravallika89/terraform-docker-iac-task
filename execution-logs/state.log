@@ -1,0 +1,11 @@
+Terraform State Verification
+
+Terraform Version: 1.17.3
+
+Command: terraform state list
+
+Result:
+No managed resources found.
+
+The infrastructure was previously created and subsequently destroyed.
+The current terraform.tfstate contains an empty resources array.
