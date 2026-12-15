@@ -139,7 +139,7 @@ Expected result:
 Destroy complete! Resources: 2 destroyed.
 
 
-![Terraform_destroy ](screenshots/07-terraformdestroy.png)
+![Terraform_destroy ](screenshots/07-terraform destroy.png)
 
 Verified the remaining Docker containers using: docker ps -a
 
