@@ -29,5 +29,6 @@ Step 3: Initialize Terraform
 terraform init
 
 This command downloaded the required Docker provider and initialized the Terraform working directory.
+![Terraform Initialization](screenshots/01-terraform-init.png)
 
 
